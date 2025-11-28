@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#00bcd4"/>
+      <stop offset="1" stop-color="#e53935"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="120" rx="14" fill="none"/>
+  <g transform="translate(18,18)">
+    <rect x="0" y="0" width="84" height="84" rx="12" fill="url(#g)"/>
+    <g transform="translate(18,18)" fill="#fff" font-family="Segoe UI, Roboto, Arial" font-weight="700" font-size="28">
+      <text x="48" y="28">CG</text>
+    </g>
+    <g transform="translate(112,12)" fill="#0f1720" font-family="Segoe UI, Roboto, Arial">
+      <text x="0" y="18" font-size="20" font-weight="700">Corevida Grid</text>
+      <text x="0" y="40" font-size="12" fill="#58606a">Where Vision Meets Structure</text>
+    </g>
+  </g>
+</svg>

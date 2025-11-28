@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact — Corevida Grid Inc.</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="logo" href="index.html">
+                <img src="assets/logo.svg" alt="Corevida Grid logo" width="160">
+            </a>
+            <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+            <nav class="main-nav" data-open="false">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html" class="contact-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Contact Us</h1>
+        <p>If you'd like to discuss a project, partnership, or opportunity, send us a message and we'll respond promptly.</p>
+
+        <form id="contactForm" class="contact-form" method="post" action="/api/contact">
+            <div class="form-row">
+                <div>
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" required>
+                </div>
+                <div>
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" required>
+                </div>
+                <div class="full">
+                    <label for="company">Company (optional)</label>
+                    <input id="company" name="company" type="text">
+                </div>
+                <div class="full">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" required></textarea>
+                </div>
+            </div>
+            <div style="margin-top:.75rem;">
+                <button type="submit" class="btn">Send Message</button>
+                <div id="formMsg" class="form-msg" aria-live="polite"></div>
+            </div>
+        </form>
+
+        <section class="panel">
+            <h2>Other ways to reach us</h2>
+            <p>Email: <a href="mailto:info@corevidagrid.com">info@corevidagrid.com</a></p>
+            <p>Address: (Example) 123 Vision Way, City, Country</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <strong>Corevida Grid Inc.</strong>
+            </div>
+            <nav class="foot-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
